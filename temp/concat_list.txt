@@ -1,0 +1,4 @@
+file 'D:/Video-editor/temp/clip_2_0_0.mp4'
+file 'D:/Video-editor/temp/clip_1_1_0.mp4'
+file 'D:/Video-editor/temp/clip_4_2_0.mp4'
+file 'D:/Video-editor/temp/clip_0_3_0.mp4'
